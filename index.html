@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>39-MAKTAB — Andijon tumani 39-umumiy o‘rta ta’lim maktabi</title>
+  <meta name="description" content="Andijon tumani 39-umumiy o‘rta ta’lim maktabining rasmiy veb-sayti — bilim, tarbiya va yuksak marralar maskani." />
+  <meta name="keywords" content="Andijon tumani, 39-maktab, umumiy o'rta ta'lim maktabi, Andijon ta'lim, maktab yangiliklari" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Andijon tumani 39-umumiy o‘rta ta’lim maktabi" />
+  <meta property="og:description" content="Kelajak sari bilim bilan! Rasmiy ta'lim portali." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon Placeholder -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230F172A'/><text x='50' y='66' font-size='48' font-family='sans-serif' font-weight='bold' fill='%23D97706' text-anchor='middle'>39</text></svg>" />
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= PRELOADER ================= -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-box">
+      <div class="preloader-emblem">39</div>
+      <div class="preloader-text">39-MAKTAB YUKLANMOQDA...</div>
+    </div>
+  </div>
+
+  <!-- ================= STICKY NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#bosh-sahifa" class="brand-logo">
+        <div class="logo-emblem" title="Maktab logotipi o‘rni (SCHOOL_CONFIG orqali almashtiriladi)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="logo-texts">
+          <span class="logo-title">39-MAKTAB</span>
+          <span class="logo-sub">Andijon tumani</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy menyu">
+        <a href="#bosh-sahifa" class="nav-link active">Bosh sahifa</a>
+        <a href="#maktab-haqida" class="nav-link">Maktab haqida</a>
+        <a href="#rahbariyat" class="nav-link">Rahbariyat</a>
+        <a href="#oqituvchilar" class="nav-link">O‘qituvchilar</a>
+        <a href="#talim-yonalishlari" class="nav-link">Ta’lim jarayoni</a>
+        <a href="#yangiliklar" class="nav-link">Yangiliklar</a>
+        <a href="#fotogalereya" class="nav-link">Fotogalereya</a>
+        <a href="#boglanish" class="nav-link">Bog‘lanish</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#boglanish" class="btn-gold nav-cta">Biz bilan bog‘lanish</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menyuni ochish">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-panel">
+      <div class="mobile-panel-head">
+        <span style="font-family:'Poppins',sans-serif; font-weight:800; font-size:1.2rem; color:var(--navy);">39-MAKTAB</span>
+        <button id="closeDrawerBtn" class="close-x" aria-label="Yopish">×</button>
+      </div>
+      <div class="mobile-links">
+        <a href="#bosh-sahifa" class="mobile-link">Bosh sahifa</a>
+        <a href="#maktab-haqida" class="mobile-link">Maktab haqida</a>
+        <a href="#rahbariyat" class="mobile-link">Rahbariyat</a>
+        <a href="#oqituvchilar" class="mobile-link">O‘qituvchilar</a>
+        <a href="#talim-yonalishlari" class="mobile-link">Ta’lim jarayoni</a>
+        <a href="#yangiliklar" class="mobile-link">Yangiliklar</a>
+        <a href="#fotogalereya" class="mobile-link">Fotogalereya</a>
+        <a href="#boglanish" class="mobile-link">Bog‘lanish</a>
+      </div>
+      <a href="#boglanish" class="btn-gold mobile-cta">Biz bilan bog‘lanish</a>
+    </div>
+  </div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="bosh-sahifa">
+    <!-- Replaceable Hero Background Image Container -->
+    <div class="hero-bg-layer" id="heroBgLayer"></div>
+    <div class="hero-gradient-overlay"></div>
+
+    <!-- Floating Decorative Glass Cards -->
+    <div class="floating-card fc-1">
+      <div class="fc-icon">🎓</div>
+      <div>
+        <div class="fc-title">Zamonaviy ta’lim</div>
+        <div class="fc-sub">STEM va xorijiy tillar</div>
+      </div>
+    </div>
+    <div class="floating-card fc-2">
+      <div class="fc-icon">🏆</div>
+      <div>
+        <div class="fc-title">Yuksak natijalar</div>
+        <div class="fc-sub">Olimpiada va tanlovlar</div>
+      </div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-pill">
+        <span class="pill-dot"></span>
+        <span>Andijon viloyati • Andijon tumani</span>
+      </div>
+      <h1 class="hero-title">Kelajak sari bilim bilan!</h1>
+      <p class="hero-subtitle">
+        Andijon tumani 39-umumiy o‘rta ta’lim maktabi — bilim, tarbiya va yuksak marralar maskani.
+      </p>
+      <div class="hero-buttons">
+        <a href="#maktab-haqida" class="btn-gold">Maktab haqida</a>
+        <a href="#boglanish" class="btn-glass">Biz bilan bog‘lanish</a>
+      </div>
+      <div class="hero-placeholder-note">
+        <span>📷 Fon rasmi o‘rni: <code>SCHOOL_CONFIG.heroImage</code> orqali haqiqiy maktab rasmini yuklang</span>
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator -->
+    <a href="#statistika" class="scroll-down" aria-label="Pastga tushish">
+      <span>Pastga suring</span>
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </a>
+  </section>
+
+  <!-- ================= STATISTICS SECTION ================= -->
+  <section class="stats-section" id="statistika">
+    <div class="container">
+      <div class="stats-grid" id="statsGrid">
+        <!-- Populated dynamically from SCHOOL_CONFIG.statistics -->
+      </div>
+      <p class="config-hint-center">
+        * Yuqoridagi raqamlar namunaviy qiymatlar bo‘lib, <code>script.js</code> faylidagi <code>SCHOOL_CONFIG.statistics</code> bo‘limidan o‘zgartiriladi.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= MAKTAB HAQIDA ================= -->
+  <section class="section" id="maktab-haqida">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-media">
+          <div class="img-placeholder-card main-building" id="aboutMainImg">
+            <div class="ph-badge">Rasm o‘rni #1</div>
+            <div class="ph-icon">🏫</div>
+            <div class="ph-title">Maktab asosiy binosi fotosurati</div>
+            <div class="ph-sub">SCHOOL_CONFIG.aboutImages.building</div>
+          </div>
+          <div class="img-placeholder-card sub-classroom" id="aboutClassImg">
+            <div class="ph-badge">Rasm o‘rni #2</div>
+            <div class="ph-icon">💻</div>
+            <div class="ph-title">Zamonaviy sinf xonasi</div>
+            <div class="ph-sub">SCHOOL_CONFIG.aboutImages.classroom</div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">Maktab haqida</span>
+          <h2 class="section-title">Sifatli ta’lim va barkamol avlod tarbiyasi markazi</h2>
+          <p class="about-lead">
+            Andijon tumani 39-umumiy o‘rta ta’lim maktabi o‘quvchilarning intellektual salohiyatini rivojlantirish, ularni zamonaviy kasb-hunar va oliy ta’limga puxta tayyorlashga xizmat qiladi.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon">📜</div>
+              <div>
+                <h4>Maktab tarixi</h4>
+                <p>Ko‘p yillik boy pedagogik an’analarga ega muassasa sifatida tuman ta’lim tizimida o‘z o‘rniga ega. (Tashkil topgan yilni konfiguratsiyadan kiriting).</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon">🎯</div>
+              <div>
+                <h4>Maktabning maqsadi va missiyasi</h4>
+                <p>Har bir o‘quvchining individual qobiliyatini kashf etish, milliy va umuminsoniy qadriyatlar ruhida tarbiyalash.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon">🔬</div>
+              <div>
+                <h4>Ta’lim sifati va zamonaviy imkoniyatlar</h4>
+                <p>Jihozlangan kimyo-biologiya laboratoriyalari, kompyuter sinflari, boy kutubxona fondi va sport majmuasi o‘quvchilar ixtiyorida.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RAHBARIYAT ================= -->
+  <section class="section section-alt" id="rahbariyat">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-eyebrow">Maktab ma’muriyati</span>
+          <h2 class="section-title">Maktab rahbariyati</h2>
+          <p class="section-sub">Ta’lim-tarbiya jarayonini boshqaruvchi mas’ul rahbarlar tarkibi</p>
+        </div>
+      </div>
+
+      <div class="leadership-grid reveal" id="leadershipGrid">
+        <!-- Populated dynamically from SCHOOL_CONFIG.leadership -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= O'QITUVCHILAR (INTERACTIVE CAROUSEL) ================= -->
+  <section class="section" id="oqituvchilar">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-eyebrow">Pedagogik jamoa</span>
+          <h2 class="section-title">Tajribali o‘qituvchilarimiz</h2>
+          <p class="section-sub">O‘z fanining fidoyilari va malakali ustozlar (ma’lumotlar konfiguratsiyadan tahrirlanadi)</p>
+        </div>
+        <div class="carousel-nav">
+          <button class="c-btn" id="teacherPrevBtn" aria-label="Oldingi o‘qituvchi">←</button>
+          <button class="c-btn" id="teacherNextBtn" aria-label="Keyingi o‘qituvchi">→</button>
+        </div>
+      </div>
+
+      <div class="carousel-viewport reveal" id="teacherViewport">
+        <div class="carousel-track" id="teacherTrack">
+          <!-- Populated dynamically from SCHOOL_CONFIG.teachers -->
+        </div>
+      </div>
+      <div class="carousel-dots" id="teacherDots"></div>
+    </div>
+  </section>
+
+  <!-- ================= TA'LIM YO'NALISHLARI ================= -->
+  <section class="section section-alt" id="talim-yonalishlari">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-eyebrow">O‘quv dasturi</span>
+          <h2 class="section-title">Ta’lim yo‘nalishlari</h2>
+          <p class="section-sub">O‘quvchilarning qiziqishi va qobiliyatiga mos zamonaviy fan bloklari</p>
+        </div>
+      </div>
+
+      <div class="tracks-grid reveal" id="tracksGrid">
+        <!-- Populated dynamically from SCHOOL_CONFIG.educationTracks -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= YANGILIKLAR (CAROUSEL + DETAIL MODAL) ================= -->
+  <section class="section" id="yangiliklar">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-eyebrow">Axborot xizmati</span>
+          <h2 class="section-title">Maktab yangiliklari</h2>
+          <p class="section-sub">Ta’lim muassasamiz hayotidagi so‘nggi voqealar va e’lonlar</p>
+        </div>
+        <div class="carousel-nav">
+          <button class="c-btn" id="newsPrevBtn" aria-label="Oldingi yangilik">←</button>
+          <button class="c-btn" id="newsNextBtn" aria-label="Keyingi yangilik">→</button>
+        </div>
+      </div>
+
+      <div class="carousel-viewport reveal" id="newsViewport">
+        <div class="carousel-track" id="newsTrack">
+          <!-- Populated dynamically from SCHOOL_CONFIG.news -->
+        </div>
+      </div>
+      <div class="carousel-dots" id="newsDots"></div>
+    </div>
+  </section>
+
+  <!-- ================= FOTOGALEREYA (FILTER + LIGHTBOX) ================= -->
+  <section class="section section-alt" id="fotogalereya">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-eyebrow">Fotoarxiv</span>
+          <h2 class="section-title">Maktab fotogalereyasi</h2>
+          <p class="section-sub">Kategoriyalar bo‘yicha saralangan rasm o‘rinlari (o‘z suratlaringizni osongina yuklashingiz mumkin)</p>
+        </div>
+      </div>
+
+      <div class="gallery-filters reveal" id="galleryFilters">
+        <button class="filter-chip active" data-cat="Barchasi">Barchasi</button>
+        <button class="filter-chip" data-cat="Maktab binosi">Maktab binosi</button>
+        <button class="filter-chip" data-cat="Dars jarayoni">Dars jarayoni</button>
+        <button class="filter-chip" data-cat="Tadbirlar">Tadbirlar</button>
+        <button class="filter-chip" data-cat="Sport musobaqalari">Sport musobaqalari</button>
+        <button class="filter-chip" data-cat="O‘quvchilar hayoti">O‘quvchilar hayoti</button>
+        <button class="filter-chip" data-cat="Bayramlar">Bayramlar</button>
+      </div>
+
+      <div class="gallery-grid reveal" id="galleryGrid">
+        <!-- Populated dynamically from SCHOOL_CONFIG.gallery -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VIDEO PRESENTATION SECTION ================= -->
+  <section class="section" id="video-lavhalar">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-eyebrow">Videogalereya</span>
+          <h2 class="section-title">Maktab hayotidan videolavhalar</h2>
+          <p class="section-sub">Taqdimot videolari va ochiq dars lavhalari (URL havolalarini konfiguratsiyadan almashtiring)</p>
+        </div>
+      </div>
+
+      <div class="video-layout reveal">
+        <!-- Main Video Presentation Card -->
+        <div class="main-video-card" id="mainVideoTrigger">
+          <div class="video-thumb-placeholder">
+            <span class="video-badge">Asosiy taqdimot video o‘rni</span>
+            <button type="button" class="play-pulse-btn" aria-label="Videoni ijro etish">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </button>
+            <h3 id="mainVideoTitle">Andijon tumani 39-maktab video taqdimoti</h3>
+            <p>Videoni ko‘rish uchun bosing (SCHOOL_CONFIG.videos[0])</p>
+          </div>
+        </div>
+
+        <!-- Side School Activities Video List -->
+        <div class="side-videos-list" id="sideVideosList">
+          <!-- Populated dynamically from SCHOOL_CONFIG.videos -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= YUTUQLAR VA TADBIRLAR ================= -->
+  <section class="section section-alt" id="yutuqlar">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-eyebrow">Faxrimiz</span>
+          <h2 class="section-title">Yutuqlar va tadbirlar</h2>
+          <p class="section-sub">O‘quvchilar yutuqlari, fan olimpiadalari, sport musobaqalari va ma’naviy tadbirlar</p>
+        </div>
+      </div>
+
+      <div class="achievements-grid reveal" id="achievementsGrid">
+        <!-- Populated dynamically from SCHOOL_CONFIG.achievements -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOKATSIYA (GOOGLE MAPS PLACEHOLDER) ================= -->
+  <section class="section" id="lokatsiya">
+    <div class="container">
+      <div class="location-card reveal">
+        <div class="location-info">
+          <span class="section-eyebrow">Bizning manzil</span>
+          <h2 class="section-title" style="font-size:1.75rem;">Maktab joylashuvi</h2>
+          <p class="location-address">
+            📍 Andijon tumani, 39-umumiy o‘rta ta’lim maktabi, Andijon viloyati, O‘zbekiston.
+          </p>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:22px;">
+            Aniq xarita koordinatalarini <code>script.js</code> faylidagi <code>SCHOOL_CONFIG.mapEmbedUrl</code> maydoniga Google Maps "Embed a map" havolasini qo‘yish orqali ulashingiz mumkin.
+          </p>
+          <div class="location-actions">
+            <a href="#" id="openMapsBtn" target="_blank" rel="noopener noreferrer" class="btn-gold">
+              Google Maps orqali ochish
+            </a>
+            <a href="#" id="directionsBtn" target="_blank" rel="noopener noreferrer" class="btn-outline">
+              Yo‘nalishni ko‘rish
+            </a>
+          </div>
+        </div>
+
+        <div class="map-frame-wrap" id="mapContainer">
+          <!-- Map iframe or editable placeholder rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INSTAGRAM & TELEGRAM ================= -->
+  <section class="section section-alt" id="ijtimoiy-tarmoqlar">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-eyebrow">Rasmiy sahifalar</span>
+          <h2 class="section-title">Ijtimoiy tarmoqlarda kuzating</h2>
+          <p class="section-sub">Maktab yangiliklari va e’lonlaridan birinchilardan bo‘lib xabardor bo‘ling</p>
+        </div>
+      </div>
+
+      <div class="social-cards-grid reveal">
+        <!-- Instagram Card -->
+        <div class="social-card instagram-card">
+          <div class="sc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+          <div class="sc-body">
+            <h3>Instagram sahifamiz</h3>
+            <p>Maktab tadbirlari, fotoreportajlar va o‘quvchilar hayotidan eng yorqin lahzalar.</p>
+            <div class="sc-placeholder-tag">Havola o‘rni: <code>INSTAGRAM_URL</code></div>
+          </div>
+          <a href="#" id="instagramLinkBtn" target="_blank" rel="noopener noreferrer" class="btn-gold">
+            Follow us
+          </a>
+        </div>
+
+        <!-- Telegram Card -->
+        <div class="social-card telegram-card">
+          <div class="sc-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </div>
+          <div class="sc-body">
+            <h3>Rasmiy Telegram kanal</h3>
+            <p>Tezkor e’lonlar, dars jadvallari, olimpiada natijalari va ota-onalar uchun muhim xabarlar.</p>
+            <div class="sc-placeholder-tag">Havola o‘rni: <code>TELEGRAM_URL</code></div>
+          </div>
+          <a href="#" id="telegramLinkBtn" target="_blank" rel="noopener noreferrer" class="btn-navy">
+            Join channel
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section class="section" id="boglanish">
+    <div class="container">
+      <div class="contact-layout reveal">
+        <div class="contact-info-panel">
+          <span class="section-eyebrow" style="color:var(--gold-light);">Aloqa markazi</span>
+          <h2 class="section-title" style="color:#fff;">Biz bilan bog‘laning</h2>
+          <p style="color:rgba(255,255,255,0.8); margin-bottom:28px;">
+            Qabul jarayoni, o‘quv dasturlari yoki hamkorlik yuzasidan savollaringiz bo‘lsa, murojaat qiling.
+          </p>
+
+          <div class="contact-detail-list">
+            <div class="cd-item">
+              <div class="cd-icon">📞</div>
+              <div>
+                <div class="cd-label">Maktab telefon raqami</div>
+                <div class="cd-val" id="contactPhoneDisplay">[+998 XX XXX-XX-XX — telefon raqamini kiriting]</div>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon">✉️</div>
+              <div>
+                <div class="cd-label">Elektron pochta</div>
+                <div class="cd-val" id="contactEmailDisplay">[maktab39@example.uz — email manzilini kiriting]</div>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon">📍</div>
+              <div>
+                <div class="cd-label">Manzil</div>
+                <div class="cd-val" id="contactAddressDisplay">Andijon tumani, 39-umumiy o‘rta ta’lim maktabi, Andijon viloyati, O‘zbekiston</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-panel">
+          <h3 style="font-family:'Poppins',sans-serif; font-size:1.35rem; margin-bottom:6px;">Murojaat yuborish</h3>
+          <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:20px;">
+            Barcha maydonlarni to‘ldiring. Forma tekshiruvdan o‘tgach natija ko‘rsatiladi.
+          </p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName">Ism va familiyangiz *</label>
+              <input type="text" id="senderName" placeholder="Masalan: Alisher Karimov" required />
+              <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderPhone">Telefon raqamingiz *</label>
+              <input type="tel" id="senderPhone" placeholder="+998 90 123 45 67" required />
+              <span class="error-msg" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Xabar matni *</label>
+              <textarea id="senderMessage" rows="4" placeholder="Savol yoki taklifingizni yozing..." required></textarea>
+              <span class="error-msg" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn-gold" style="width:100%; padding:14px;">Yuborish</button>
+          </form>
+
+          <div class="form-feedback-box" id="formFeedbackBox"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#bosh-sahifa" class="brand-logo" style="color:#fff;">
+            <div class="logo-emblem">39</div>
+            <div class="logo-texts">
+              <span class="logo-title" style="color:#fff;">39-MAKTAB</span>
+              <span class="logo-sub" style="color:#94A3B8;">Andijon tumani</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            Andijon tumani 39-umumiy o‘rta ta’lim maktabi — kelajak avlodga zamonaviy bilim va yuksak ma’naviy tarbiya beruvchi ta’lim dargohi.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tezkor havolalar</h4>
+          <ul>
+            <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+            <li><a href="#maktab-haqida">Maktab haqida</a></li>
+            <li><a href="#rahbariyat">Rahbariyat</a></li>
+            <li><a href="#oqituvchilar">O‘qituvchilar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bo‘limlar</h4>
+          <ul>
+            <li><a href="#talim-yonalishlari">Ta’lim jarayoni</a></li>
+            <li><a href="#yangiliklar">Yangiliklar</a></li>
+            <li><a href="#fotogalereya">Fotogalereya</a></li>
+            <li><a href="#yutuqlar">Yutuqlar va tadbirlar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aloqa va tarmoqlar</h4>
+          <ul>
+            <li><a href="#lokatsiya">📍 Maktab lokatsiyasi</a></li>
+            <li><a href="#" id="footerInstaLink" target="_blank" rel="noopener noreferrer">📸 Instagram (INSTAGRAM_URL)</a></li>
+            <li><a href="#" id="footerTgLink" target="_blank" rel="noopener noreferrer">✈️ Telegram (TELEGRAM_URL)</a></li>
+            <li><a href="#boglanish">📞 Bog‘lanish bo‘limi</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Andijon tumani 39-umumiy o‘rta ta’lim maktabi. Barcha huquqlar himoyalangan.</span>
+        <span>Rasmiy axborot portali</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= NEWS DETAIL MODAL ================= -->
+  <div class="modal-backdrop" id="newsModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeNewsModal" aria-label="Yopish">×</button>
+      <div class="modal-img-placeholder" id="newsModalImg">
+        <span>📰 Yangilik rasmi o‘rni (SCHOOL_CONFIG.news)</span>
+      </div>
+      <div class="modal-date" id="newsModalDate"></div>
+      <h3 class="modal-title" id="newsModalTitle"></h3>
+      <p class="modal-body-text" id="newsModalContent"></p>
+    </div>
+  </div>
+
+  <!-- ================= GALLERY LIGHTBOX MODAL ================= -->
+  <div class="modal-backdrop" id="lightboxModal">
+    <div class="lightbox-box">
+      <button class="modal-close" id="closeLightboxBtn" aria-label="Yopish">×</button>
+      <button class="lb-arrow lb-prev" id="lbPrevBtn" aria-label="Oldingi rasm">‹</button>
+      <button class="lb-arrow lb-next" id="lbNextBtn" aria-label="Keyingi rasm">›</button>
+      <div class="lb-media" id="lbMediaContainer"></div>
+      <div class="lb-caption">
+        <span class="lb-cat-badge" id="lbCategory"></span>
+        <h4 id="lbTitle"></h4>
+        <p id="lbHint"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= VIDEO PLAYER MODAL ================= -->
+  <div class="modal-backdrop" id="videoModal">
+    <div class="modal-box" style="max-width:760px;">
+      <button class="modal-close" id="closeVideoModal" aria-label="Yopish">×</button>
+      <h3 class="modal-title" id="videoModalTitle" style="margin-bottom:14px;"></h3>
+      <div class="video-player-frame" id="videoPlayerFrame"></div>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
