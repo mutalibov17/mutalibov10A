@@ -35,7 +35,7 @@
       },
       {
         role: "Ma’naviy-ma’rifiy ishlar bo‘yicha mas’ul",
-        name: "Aziz Qobilova Umidjonovna",
+        name: "Aziza Qobilova Umidjonovna",
         bio: "O‘quvchilarning ma’naviy-axloqiy tarbiyasi, madaniy tadbirlar, to‘garaklar va yoshlar tashabbuslarini tashkil etadi.",
         photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_hSrY9SIEU_USbfwluZKrUvR8VuE0d8HwYSimfi_LNw&s=10"
       }
@@ -44,32 +44,32 @@
     // 7. O'QITUVCHILAR (O'qituvchilar ro'yxatini kiriting)
     teachers: [
       {
-        name: "[O‘qituvchi F.I.Sh. #1]",
+        name: "Azizbek Qodirov Kozimovich",
         subject: "Matematika va informatika",
-        experience: "[Tajriba yili, masalan: 15 yil]",
+        experience: "[Tajriba yili,  15 yil]",
         desc: "Aniq fanlar bo‘yicha olimpiada ishtirokchilarini tayyorlash va mantiqiy fikrlashni rivojlantirish mutaxassisi.",
-        photo: ""
+        photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSigdKzOSXm7eW_KzMUx6ATftFRhqKLySHbUdVfF8I7Fw&s=10"
       },
       {
-        name: "[O‘qituvchi F.I.Sh. #2]",
+        name: "Laylo Rayimova Shuhratovna",
         subject: "Ingliz tili fani",
-        experience: "[Tajriba yili, masalan: 10 yil]",
+        experience: "[Tajriba yili,  10 yil]",
         desc: "Zamonaviy kommunikativ metodikalar asosida xorijiy tillarni chuqur o‘rgatuvchi pedagog.",
-        photo: ""
+        photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm7YvteL5cq4xUQ-MYRnrqxGz8akYcENjgjc5ATxFbiQ&s=10"
       },
       {
-        name: "[O‘qituvchi F.I.Sh. #3]",
+        name: "Bekhzodbek Sanjarov Farxodivich",
         subject: "Kimyo va biologiya",
-        experience: "[Tajriba yili, masalan: 12 yil]",
+        experience: "[Tajriba yili,  12 yil]",
         desc: "Laboratoriya mashg‘ulotlari va tabiiy fanlar amaliyotini samarali tashkil etuvchi ustoz.",
-        photo: ""
+        photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_XTWwX4ltYJphzxJuHc0gyzkCi9ljBUICwy9iJSDtg&s=10"
       },
       {
-        name: "[O‘qituvchi F.I.Sh. #4]",
+        name: "Sanjarbek Odilov Qodirivich",
         subject: "Ona tili va adabiyot",
-        experience: "[Tajriba yili, masalan: 18 yil]",
+        experience: "[Tajriba yili, 18 yil]",
         desc: "O‘quvchilarda nutq madaniyati, badiiy tafakkur va kitobxonlik ko‘nikmalarini shakllantiruvchi pedagog.",
-        photo: ""
+        photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSohgCG_XMtmeqx-pSq3Xp-ek74qA1gaW9U2f__cwHpcg&s=10"
       }
     ],
   
