@@ -92,7 +92,7 @@
         title: "Maktabimizda “Bilimlar bellashuvi” fan haftaligi boshlandi",
         excerpt: "Aniq va tabiiy fanlar yo‘nalishida o‘quvchilar o‘rtasida intellektual bellashuv va ochiq darslar tashkil etildi.",
         fullText: "Andijon tumani 39-umumiy o‘rta ta’lim maktabida o‘quvchilarning fanlarga bo‘lgan qiziqishini oshirish maqsadida fan haftaligi o‘tkazilmoqda. Haftalik doirasida viktorinalar, laboratoriya ko‘rgazmalari va eng faol o‘quvchilarni taqdirlash marosimi rejalashtirilgan. (Ushbu matnni haqiqiy yangilik bilan almashtiring).",
-        image: ""
+        image: "https://ibb.co/jPKNPS1R"
       },
       {
         id: 2,
@@ -100,7 +100,7 @@
         title: "O‘quvchilarimiz tuman fan olimpiadasida muvaffaqiyatli qatnashdi",
         excerpt: "Matematika, ingliz tili va tarix fanlaridan maktab jamoasi faxrli o‘rinlarni qo‘lga kiritdi.",
         fullText: "Tuman miqyosida o‘tkazilgan asosiy fan olimpiadasida 39-maktab o‘quvchilari yuqori natijalar ko‘rsatib, viloyat bosqichiga yo‘llanma oldilar. Ustozlar va o‘quvchilarni tabriklaymiz! (Batafsil ma’lumotni SCHOOL_CONFIG.news bo‘limidan tahrirlang).",
-        image: ""
+        image: "https://ibb.co/vCD7zrcQ"
       },
       {
         id: 3,
@@ -108,7 +108,7 @@
         title: "Maktab kutubxonasi yangi badiiy va ilmiy adabiyotlar bilan boyitildi",
         excerpt: "Kitobxonlik madaniyatini oshirish doirasida o‘quvchilar uchun yangi o‘zbek va jahon adabiyoti namunalari keltirildi.",
         fullText: "Maktab axborot-resurs markaziga turli yosh toifasidagi o‘quvchilar uchun mo‘ljallangan ensiklopediyalar, badiiy asarlar va o‘quv qo‘llanmalari topshirildi.",
-        image: ""
+        image: "https://ibb.co/Fqnb05RL"
       },
       {
         id: 4,
@@ -116,7 +116,7 @@
         title: "“Sog‘lom avlod” sport musobaqalari o‘tkazildi",
         excerpt: "Yuqori sinf o‘quvchilari o‘rtasida voleybol, shaxmat va yengil atletika bo‘yicha musobaqalar tashkil etildi.",
         fullText: "Jismoniy tarbiya o‘qituvchilari tashabbusi bilan maktab sport zalida o‘quvchilar o‘rtasida sog‘lom raqobat va jamoaviylikni mustahkamlovchi sport festivali bo‘lib o‘tdi.",
-        image: ""
+        image: "https://ibb.co/DH0yC63r"
       }
     ],
   
