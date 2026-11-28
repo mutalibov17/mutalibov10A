@@ -7,8 +7,8 @@
     heroImage: "", // Haqiqiy maktab rasmi URL manzilini shu yerga qo'ying
   
     aboutImages: {
-      building: "", // Maktab binosi rasmi URL manzili
-      classroom: "" // Sinf xonasi rasmi URL manzili
+      building: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ8hiRIq1IE5hQuhH-dCCj-Uy8IsE7mKsq0x9RCk7aBg&s=10", // Maktab binosi rasmi URL manzili
+      classroom: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTk3auOEyuxlUaC5Z9dfSt5DojekDsFJoi7cmZe10GKA&s=10" // Sinf xonasi rasmi URL manzili
     },
   
     // 4. STATISTIKA (Namunaviy qiymatlarni o'zgartiring)
