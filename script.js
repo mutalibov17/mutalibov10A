@@ -23,21 +23,21 @@
     leadership: [
       {
         role: "Maktab direktori",
-        name: "[Maktab direktori F.I.Sh. — tahrirlang]",
+        name: "Azizbek Turgunov Aliyevich",
         bio: "Ta’lim muassasasi strategik rivojlanishi, pedagogik jamoa faoliyati va o‘quv-tarbiya jarayoni sifatiga rahbarlik qiladi.",
-        photo: ""
+        photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdQrzeidNHVAN6VE4ZbOVxQFdLFX3U-QFbvBeWnjMZqA&s"
       },
       {
         role: "O‘quv ishlari bo‘yicha direktor o‘rinbosari",
-        name: "[Direktor o‘rinbosari F.I.Sh. — tahrirlang]",
+        name: "Xurboyev Boburjon Akramovich",
         bio: "Dars jadvallari, o‘quv dasturlari ijrosi, fan olimpiadalari va ta’lim sifati monitoringini muvofiqlashtiradi.",
-        photo: ""
+        photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv7IBZu-NXczuXZ3OAYK-jKspgsAa_LIv7OPgDhxrmhQ&s=10"
       },
       {
         role: "Ma’naviy-ma’rifiy ishlar bo‘yicha mas’ul",
-        name: "[Ma’naviy-ma’rifiy ishlar mas’uli F.I.Sh. — tahrirlang]",
+        name: "Aziz Qobilova Umidjonovna",
         bio: "O‘quvchilarning ma’naviy-axloqiy tarbiyasi, madaniy tadbirlar, to‘garaklar va yoshlar tashabbuslarini tashkil etadi.",
-        photo: ""
+        photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_hSrY9SIEU_USbfwluZKrUvR8VuE0d8HwYSimfi_LNw&s=10"
       }
     ],
   
